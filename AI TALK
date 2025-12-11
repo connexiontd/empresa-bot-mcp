@@ -1,0 +1,10 @@
+Antes de aceptar tus recomendaciones primero te respondo. (quiza tus recomendaciones cambien) 
+
+¿Cada tienda Pinco tiene su propio número de WhatsApp?
+Si, es verdad, es mas facil asi.
+¿Quién actualiza el FAQ?
+Eso está en google docs, podríamos hacerlo por medio de make. Creo un scenario que active con webhook. Este webhook tiene 2 objetos de entrada. TEXTO y OPERACION. La OPERACION puede ser. Insert ó Replace. Insert, agrega parrafo en FAQ. Replace, elimina todo y agrega un nuevo faq. Entonces jugando con insert y replace puede eliminar todo haciendo un replace del documento por "" (vacio) y haciendo varios insert consecutivos. Podríamos usar appscript de google para que por medio de una funcion "GET" este pueda leer de forma online el FAQ y crear un archivo temporal y que este se actualice diariamente. 
+¿Las 3 Pinco ya están operativas o es solo Empresa por ahora?
+Todas operan actualmente. Voy a hacer ferre. Luego configuro las pinco. La prueba se hara con pinco norte (las otras pinco son sur y centro). 
+¿Las tiendas Pinco comparten métodos de pago o cada una tiene los suyos?
+Unos se comparten y otros no.

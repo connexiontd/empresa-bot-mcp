@@ -1,0 +1,34 @@
+{
+  "name": "empresa-bot-mcp",
+  "version": "1.0.0",
+  "description": "Bot de WhatsApp con MCP para Empresa",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "functions-framework --target=handleWhatsAppMessage --port=8080",
+    "dev": "functions-framework --target=handleWhatsAppMessage --port=8080 --signature-type=http",
+    "deploy": "gcloud functions deploy empresa-bot --runtime nodejs20 --trigger-http --allow-unauthenticated --entry-point handleWhatsAppMessage --region us-central1",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "mcp",
+    "claude"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.68.0",
+    "@supabase/supabase-js": "^2.79.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@google-cloud/functions-framework": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
